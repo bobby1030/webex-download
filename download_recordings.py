@@ -42,7 +42,7 @@ def download_recording(recording_id, output_dir):
                 total=videosize,
                 desc=f"Downloading {recording_id}",
             ) as stream:
-                with open(os.path.join(output_dir, f"{recording_id}.mp4"), "wb") as f:
+                with open(os.path.join(output_dir, filename), "wb") as f:
                     shutil.copyfileobj(stream, f)
 
         else:
